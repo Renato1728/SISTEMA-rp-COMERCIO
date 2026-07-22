@@ -1,0 +1,36 @@
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0b7d3b, #0b63c7);
+  padding: 20px;
+}
+
+.logo {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.menu {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.menu:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.ativo {
+  background: white;
+  color: #0b7d3b;
+  font-weight: bold;
+}
