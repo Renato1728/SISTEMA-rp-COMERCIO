@@ -42,7 +42,7 @@ export default function HistoricoVendas() {
                   : "-"}
               </td>
 
-              <td>{venda.clienteId}</td>
+              <td>{venda.clienteNome}</td>
 
               <td>
                 R$ {Number(venda.total || 0).toFixed(2)}

@@ -7,7 +7,7 @@ import Dashboard from "./components/Dashboard";
 import CadastroCliente from "./components/CadastroCliente";
 import Carrinho from "./components/Carrinho";
 import HistoricoVendas from "./components/HistoricoVendas";
-
+import Orcamentos from "./components/Orcamentos";
 function App() {
   const [pagina, setPagina] = useState("dashboard");
 
@@ -21,6 +21,8 @@ function App() {
 
     case "carrinho":
   return <Carrinho />;
+  case "orcamentos":
+  return <Orcamentos />;
 case "historico":
   return <HistoricoVendas />;
       default:

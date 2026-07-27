@@ -6,6 +6,7 @@ function Sidebar2({ pagina, setPagina }) {
     { id: "produtos", nome: "📦 Produtos" },
     { id: "clientes", nome: "👥 Clientes" },
     { id: "carrinho", nome: "🛒 Carrinho" },
+    { id: "orcamentos", nome: "📄 Orçamentos" },
     { id: "historico", nome: "📋 Histórico" },
   ];
 
