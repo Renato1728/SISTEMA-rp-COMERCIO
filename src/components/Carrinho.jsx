@@ -16,7 +16,7 @@ export default function Carrinho() {
   const [produtoSelecionado, setProdutoSelecionado] = useState("");
   const [quantidade, setQuantidade] = useState(1);
   const [itensCarrinho, setItensCarrinho] = useState([]);
-
+  const [pesquisaProduto, setPesquisaProduto] = useState("");
   useEffect(() => {
     carregarClientes();
     carregarProdutos();
@@ -222,7 +222,15 @@ try {
           </option>
         ))}
       </select>
+<input
+  type="text"
+  placeholder="Pesquisar produto..."
+  value={pesquisaProduto}
+  onChange={(e) => setPesquisaProduto(e.target.value)}
+/>
 
+<br />
+<br />
       <label>Produto</label>
       <select
         value={produtoSelecionado}
@@ -230,7 +238,13 @@ try {
       >
         <option value="">Selecione o produto</option>
 
-        {produtos.map((produto) => (
+        {produtos
+  .filter((produto) =>
+    produto.nome
+      .toLowerCase()
+      .includes(pesquisaProduto.toLowerCase())
+  )
+  .map((produto) => (
           <option key={produto.id} value={produto.id}>
             {produto.nome}
           </option>
